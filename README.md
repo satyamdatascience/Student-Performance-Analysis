@@ -103,4 +103,4 @@ Satyam Chauhan
 
 Engineering Student | Aspiring Data Scientist
 
-GitHub: https://github.com/satyamchauhan1819
+GitHub: https://github.com/satyamdatascience/Student-Performance-Analysis
